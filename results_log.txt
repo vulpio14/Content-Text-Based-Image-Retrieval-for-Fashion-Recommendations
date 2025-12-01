@@ -1,0 +1,32 @@
+Image 1760.jpg
+Image-only
+
+Model: VGG-only
+Image name of the top 5 nearest neighbors: ['2003.jpg', '2252.jpg', '1996.jpg', '2032.jpg', '2240.jpg']
+Distances to the top 5 nearest neighbors: [[0.26965767 0.27079588 0.2785753  0.28078884 0.28423756]]
+Average Distance: 0.27681106328964233
+
+Image 1760.jpg
+Image-only
+
+Model: ResNet-only
+Image name of the top 5 nearest neighbors: ['11472.jpg', '21454.jpg', '5176.jpg', '1754.jpg', '11438.jpg']
+Distances to the top 5 nearest neighbors: [[0.23738366 0.24108386 0.25191522 0.25192225 0.26956528]]
+Average Distance: 0.25037404894828796
+
+Image 1760.jpg
+Image-only
+
+Model: Inception-only
+Image name of the top 5 nearest neighbors: ['19684.jpg', '24928.jpg', '33222.jpg', '7205.jpg', '32403.jpg']
+Distances to the top 5 nearest neighbors: [[0.31095737 0.32291782 0.33490092 0.3373596  0.33839357]]
+Average Distance: 0.32890585064888
+
+Image 1760.jpg
+Image-only
+
+Model: DenseNet-only
+Image name of the top 5 nearest neighbors: ['7629.jpg', '1849.jpg', '1754.jpg', '7281.jpg', '3846.jpg']
+Distances to the top 5 nearest neighbors: [[0.39703482 0.41772753 0.41980767 0.42007542 0.42361665]]
+Average Distance: 0.41565242409706116
+

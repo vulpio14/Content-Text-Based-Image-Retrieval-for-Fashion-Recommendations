@@ -1,0 +1,106 @@
+{
+  "notification": {},
+  "meta": {
+    "code": 200,
+    "requestId": "unique-request-id-12345"
+  },
+  "data": [
+    {
+      "id": "1",
+      "price": null,
+      "discountedPrice": null,
+      "styleType": null,
+      "productTypeId": null,
+      "articleNumber": null,
+      "visualTag": "",
+      "productDisplayName": "Dream It & Believe It Pink T-Shirt",
+      "variantName": null,
+      "myntraRating": null,
+      "catalogAddDate": null,
+      "brandName": "Actual Sport",
+      "ageGroup": null,
+      "gender": null,
+      "baseColour": "Pink",
+      "colour1": null,
+      "colour2": null,
+      "fashionType": null,
+      "season": null,
+      "year": null,
+      "usage": null,
+      "vat": null,
+      "displayCategories": null,
+      "weight": null,
+      "navigationId": null,
+      "landingPageUrl": null,
+      "articleAttributes": {},
+      "crossLinks": [],
+      "brandUserProfile": {},
+      "codEnabled": true,
+      "styleImages": {
+        "default": {
+          "imageURL": "http://example.com/default-image-1.jpg",
+          "resolutions": {}
+        }
+      },
+      "productDescriptors": {
+        "description": {
+          "descriptorType": "description",
+          "value": "A casual oversized pink t-shirt featuring bold white text 'Dream it & Believe it!' on the back, paired with a matching pink cap and beige pants. Comfortable and stylish, perfect for casual outings."
+        },
+        "style_note": {
+          "descriptorType": "style_note",
+          "value": "Oversized, Casual"
+        }
+      }
+    },
+    {
+      "id": "2",
+      "price": null,
+      "discountedPrice": null,
+      "styleType": null,
+      "productTypeId": null,
+      "articleNumber": null,
+      "visualTag": "",
+      "productDisplayName": "Texture Club Black T-Shirt",
+      "variantName": null,
+      "myntraRating": null,
+      "catalogAddDate": null,
+      "brandName": "Texture Club",
+      "ageGroup": null,
+      "gender": null,
+      "baseColour": "Black",
+      "colour1": null,
+      "colour2": null,
+      "fashionType": null,
+      "season": null,
+      "year": null,
+      "usage": null,
+      "vat": null,
+      "displayCategories": null,
+      "weight": null,
+      "navigationId": null,
+      "landingPageUrl": null,
+      "articleAttributes": {},
+      "crossLinks": [],
+      "brandUserProfile": {},
+      "codEnabled": true,
+      "styleImages": {
+        "default": {
+          "imageURL": "http://example.com/default-image-2.jpg",
+          "resolutions": {}
+        }
+      },
+      "productDescriptors": {
+        "description": {
+          "descriptorType": "description",
+          "value": "An oversized black t-shirt with bold pink and white 'Texture Club' text on the back. Designed for a relaxed and edgy look, perfect for streetwear styling."
+        },
+        "style_note": {
+          "descriptorType": "style_note",
+          "value": "Oversized, Streetwear"
+        }
+      }
+    }
+    // Repeat the same pattern for the remaining products...
+  ]
+}

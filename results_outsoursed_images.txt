@@ -1,0 +1,39 @@
+Image 1.jpg
+Recommended images: ['5840.jpg', '13998.jpg', '26478.jpg', '18233.jpg', '11773.jpg']
+Distances: [[0.5664259  0.5713285  0.5721581  0.57271814 0.5737668 ]]
+
+Image 2.jpg
+Recommended images: ['14015.jpg', '31460.jpg', '22624.jpg', '7551.jpg', '22602.jpg']
+Distances: [[0.56136537 0.59336865 0.59342813 0.5939169  0.59861803]]
+
+Image 3.jpg
+Recommended images: ['12198.jpg', '50193.jpg', '31797.jpg', '9766.jpg', '42112.jpg']
+Distances: [[0.4775092  0.47782063 0.48102576 0.48130852 0.48491532]]
+
+Image 4.jpg
+Recommended images: ['3198.jpg', '2972.jpg', '1616.jpg', '2986.jpg', '1942.jpg']
+Distances: [[0.6685855  0.67124754 0.674097   0.6767071  0.6790404 ]]
+
+Image 5.jpg
+Recommended images: ['8793.jpg', '37725.jpg', '29287.jpg', '16312.jpg', '27539.jpg']
+Distances: [[0.34852654 0.35127807 0.3573479  0.3574444  0.35881352]]
+
+Image 6.jpg
+Recommended images: ['20379.jpg', '37160.jpg', '41404.jpg', '18959.jpg', '56650.jpg']
+Distances: [[0.4418648  0.4422322  0.46402562 0.46808767 0.4736486 ]]
+
+Image 7.jpg
+Recommended images: ['8317.jpg', '3975.jpg', '16325.jpg', '33314.jpg', '32490.jpg']
+Distances: [[0.43661916 0.44083077 0.44720548 0.4481495  0.4497444 ]]
+
+Image 8.jpg
+Recommended images: ['27973.jpg', '3328.jpg', '3324.jpg', '4040.jpg', '3330.jpg']
+Distances: [[0.35838956 0.38690197 0.3962183  0.40612483 0.40843034]]
+
+Image 9.jpg
+Recommended images: ['3328.jpg', '2282.jpg', '12833.jpg', '4042.jpg', '9538.jpg']
+Distances: [[0.38989156 0.391598   0.39424014 0.39571196 0.39693087]]
+
+Image 10.jpg
+Recommended images: ['16664.jpg', '1895.jpg', '16280.jpg', '16442.jpg', '14108.jpg']
+Distances: [[0.5293375  0.54299855 0.55166554 0.5658444  0.5737332 ]]

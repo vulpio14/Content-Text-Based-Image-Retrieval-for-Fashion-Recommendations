@@ -1,0 +1,108 @@
+Image 1760.jpg
+Text-only
+
+Model: SimpleRNN-only
+Recommended images: ['15031.jpg', '1857.jpg', '1533.jpg', '17150.jpg', '23921.jpg']
+Distances: [[0.05488008 0.09659481 0.12672156 0.18369532 0.1950481 ]]
+Average Distance: 0.13138798
+
+Model: GRU-only
+Recommended images: ['27353.jpg', '27348.jpg', '27354.jpg', '27347.jpg', '14997.jpg']
+Distances: [[0.16507328 0.16507328 0.16507328 0.16507328 0.17293197]]
+Average Distance: 0.16664502
+
+Model: LSTM-only
+Recommended images: ['1533.jpg', '15031.jpg', '27347.jpg', '27348.jpg', '27353.jpg']
+Distances: [[0.09491611 0.1038332  0.11077654 0.11077654 0.11077654]]
+Average Distance: 0.10621579
+
+Model: Text-only
+Recommended images: ['15031.jpg', '1533.jpg', '1857.jpg', '17150.jpg', '14997.jpg']
+Distances: [[0.10756004 0.14700079 0.16431534 0.20349795 0.20936763]]
+Average Distance: 0.16634835
+
+Image-only
+Model: VGG-only
+Image name of the top 5 nearest neighbors: ['2003.jpg', '2252.jpg', '1996.jpg', '2032.jpg', '2240.jpg']
+Distances to the top 5 nearest neighbors: [[0.26965767 0.27079588 0.2785753  0.28078884 0.28423756]]
+Average Distance:  0.27681106
+
+Model: ResNet-only
+Image name of the top 5 nearest neighbors: ['11472.jpg', '21454.jpg', '5176.jpg', '1754.jpg', '11438.jpg']
+Distances to the top 5 nearest neighbors: [[0.23738366 0.24108386 0.25191522 0.25192225 0.26956528]]
+Average Distance:  0.25037405
+
+Model: Inception-only
+Image name of the top 5 nearest neighbors: ['19684.jpg', '24928.jpg', '33222.jpg', '7205.jpg', '32403.jpg']
+Distances to the top 5 nearest neighbors: [[0.31095737 0.32291782 0.33490092 0.3373596  0.33839357]]
+Average Distance:  0.32890585
+
+Model: DenseNet-only
+Image name of the top 5 nearest neighbors: ['7629.jpg', '1849.jpg', '1754.jpg', '7281.jpg', '3846.jpg']
+Distances to the top 5 nearest neighbors: [[0.39703482 0.41772753 0.41980767 0.42007542 0.42361665]]
+Average Distance:  0.41565242
+
+Model: Image-only
+Image name of the top 5 nearest neighbors: ['1754.jpg', '1849.jpg', '2328.jpg', '1845.jpg', '3684.jpg']
+Distances to the top 5 nearest neighbors: [[0.41209126 0.41262364 0.41502756 0.4159314  0.42282456]]
+Average Distance:  0.41569972
+
+Model Combo:  ('vgg', 'simpleRnn')
+Image name of the top 5 nearest neighbors: ['2003.jpg', '2252.jpg', '1996.jpg', '2032.jpg', '2240.jpg']
+Distances to the top 5 nearest neighbors: [[0.2697056  0.27084345 0.2786221  0.28083563 0.28431726]]
+Average Distance:  0.27686483
+
+Model Combo:  ('vgg', 'gru')
+Image name of the top 5 nearest neighbors: ['2003.jpg', '2252.jpg', '1996.jpg', '2032.jpg', '2240.jpg']
+Distances to the top 5 nearest neighbors: [[0.26968294 0.27082074 0.27860028 0.28081363 0.2842825 ]]
+Average Distance:  0.27684003
+
+Model Combo:  ('vgg', 'lstm')
+Image name of the top 5 nearest neighbors: ['2003.jpg', '2252.jpg', '1996.jpg', '2032.jpg', '2240.jpg']
+Distances to the top 5 nearest neighbors: [[0.2696603  0.27079803 0.27857757 0.2807911  0.2842399 ]]
+Average Distance:  0.2768134
+
+Model Combo:  ('resnet', 'simpleRnn')
+Image name of the top 5 nearest neighbors: ['21454.jpg', '5176.jpg', '1754.jpg', '42396.jpg', '28999.jpg']
+Distances to the top 5 nearest neighbors: [[0.24867165 0.25635916 0.25817144 0.27443445 0.27693224]]
+Average Distance:  0.2629138
+
+Model Combo:  ('resnet', 'gru')
+Image name of the top 5 nearest neighbors: ['21454.jpg', '5176.jpg', '1754.jpg', '53795.jpg', '35981.jpg']
+Distances to the top 5 nearest neighbors: [[0.24394894 0.25476497 0.25512815 0.27313513 0.27354276]]
+Average Distance:  0.260104
+
+Model Combo:  ('resnet', 'lstm')
+Image name of the top 5 nearest neighbors: ['21454.jpg', '5176.jpg', '1754.jpg', '28999.jpg', '35981.jpg']
+Distances to the top 5 nearest neighbors: [[0.24150383 0.25230843 0.2525493  0.27017218 0.27047837]]
+Average Distance:  0.25740242
+
+Model Combo:  ('inception', 'simpleRnn')
+Image name of the top 5 nearest neighbors: ['10346.jpg', '18937.jpg', '20015.jpg', '20001.jpg', '29297.jpg']
+Distances to the top 5 nearest neighbors: [[0.34665596 0.35115886 0.35227287 0.3674981  0.37075162]]
+Average Distance:  0.3576675
+
+Model Combo:  ('inception', 'gru')
+Image name of the top 5 nearest neighbors: ['10346.jpg', '18937.jpg', '20015.jpg', '20001.jpg', '29297.jpg']
+Distances to the top 5 nearest neighbors: [[0.34616327 0.35092944 0.35232407 0.36673522 0.37062645]]
+Average Distance:  0.35735568
+
+Model Combo:  ('inception', 'lstm')
+Image name of the top 5 nearest neighbors: ['10346.jpg', '18937.jpg', '20015.jpg', '20001.jpg', '29297.jpg']
+Distances to the top 5 nearest neighbors: [[0.34565628 0.35075927 0.35205877 0.36663544 0.3704996 ]]
+Average Distance:  0.35712188
+
+Model Combo:  ('densenet', 'simpleRnn')
+Image name of the top 5 nearest neighbors: ['7629.jpg', '1849.jpg', '1754.jpg', '7281.jpg', '3846.jpg']
+Distances to the top 5 nearest neighbors: [[0.39706206 0.41773474 0.41982073 0.42008758 0.42364073]]
+Average Distance:  0.41566914
+
+Model Combo:  ('densenet', 'gru')
+Image name of the top 5 nearest neighbors: ['7629.jpg', '1849.jpg', '1754.jpg', '7281.jpg', '3846.jpg']
+Distances to the top 5 nearest neighbors: [[0.39704216 0.4177317  0.41981488 0.4200855  0.42362285]]
+Average Distance:  0.41565943
+
+Model Combo:  ('densenet', 'lstm')
+Image name of the top 5 nearest neighbors: ['7629.jpg', '1849.jpg', '1754.jpg', '7281.jpg', '3846.jpg']
+Distances to the top 5 nearest neighbors: [[0.39703584 0.4177274  0.41980863 0.4200766  0.42361665]]
+Average Distance:  0.41565305
